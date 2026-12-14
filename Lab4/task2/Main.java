@@ -1,12 +1,9 @@
 package Algos.Lab4.task2;
 
-import java.util.Scanner;
-
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        String first = scanner.next();
-        String second = scanner.next();
+        String first = "ABCBDAB";
+        String second = "BDCAB";
 
         LcsSolver solver = new LcsSolver();
         LcsResult result = solver.solve(first, second);

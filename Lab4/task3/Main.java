@@ -1,21 +1,16 @@
 package Algos.Lab4.task3;
 
-import java.util.ArrayList;
 import java.util.List;
-import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int n = scanner.nextInt();
-        int capacity = scanner.nextInt();
-
-        List<Item> items = new ArrayList<>(n);
-        for (int i = 0; i < n; i++) {
-            int weight = scanner.nextInt();
-            int value = scanner.nextInt();
-            items.add(new Item(weight, value));
-        }
+        int capacity = 6;
+        List<Item> items = List.of(
+                new Item(2, 6),
+                new Item(3, 8),
+                new Item(4, 9),
+                new Item(1, 3)
+        );
 
         KnapsackSolver solver = new KnapsackSolver();
         KnapsackResult result = solver.solve(items, capacity);
